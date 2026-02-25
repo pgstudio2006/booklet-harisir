@@ -1,0 +1,51 @@
+1. Level | Project Title
+2. Basic | LED Blink using Arduino
+3. Basic | Traffic Light using 555 Timer
+4. Basic | Push Button Toggle Circuit
+5. Basic | Buzzer Alarm System
+6. Basic | LDR Based Automatic Night Lamp
+7. Basic | Temperature Indicator using LM35
+8. Basic | Ultrasonic Distance Indicator
+9. Basic | Basic Line Follower (Analog)
+10. Basic | Servo Motor Sweep
+11. Basic | PWM LED Brightness Control
+12. Basic | Digital Dice using LEDs
+13. Basic | Water Level Indicator
+14. Basic | IR Obstacle Detection Circuit
+15. Basic | DC Motor Speed Control
+16. Basic | 7-Segment Counter
+17. Basic | PIR Motion Alarm
+18. Basic | Soil Moisture Indicator
+19. Basic | Clap Switch
+20. Basic | RGB LED Control
+21. Basic | Relay Controlled Appliance Switching
+22. Intermediate | Arduino Line Follower Robot (2WD)
+23. Intermediate | Obstacle Avoidance Robot (2WD)
+24. Intermediate | Smart Irrigation Controller
+25. Intermediate | RFID Access Control System
+26. Intermediate | Bluetooth Controlled Robot
+27. Intermediate | Digital Weather Station
+28. Intermediate | Password Based Door Lock
+29. Intermediate | Smart Dustbin (Ultrasonic)
+30. Intermediate | NodeMCU Based IoT Appliance Control
+31. Intermediate | Energy Monitoring System
+32. Advanced | NodeMCU Based Home Automation Server
+33. Advanced | SPI Communication Between Two Arduinos
+34. Advanced | I2C Multi-Sensor Network
+35. Advanced | Data Logger with SD Card + RTC
+36. Advanced | PID Controlled Line Follower
+37. Advanced | Smart Greenhouse Automation
+38. Advanced | Battery Monitoring System
+39. Advanced | Industrial Temperature Controller
+40. Advanced | Raspberry Pi Based Local Web Dashboard
+41. Advanced | Motor Speed Measurement using Hall Sensor
+42. Pro | IMU-Based Tilt Angle Measurement & Stability Indicator
+43. Pro | Autonomous Maze Solving Robot (2WD)
+44. Pro | Smart Object Sorting System
+45. Pro | Battery Health Monitoring & Automatic Cutoff System
+46. Pro | Multi-Node Sensor Network using MQTT (NodeMCU)
+47. Pro | Embedded Web Based Monitoring System
+48. Pro | Solar Tracking System (Single Axis)
+49. Pro | NodeMCU Multi-Sensor Web Monitoring System
+50. Pro | Smart Traffic Signal Controller Simulation
+51. Pro | Closed Loop DC Motor Speed Control System

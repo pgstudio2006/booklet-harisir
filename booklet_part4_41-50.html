@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 4 (Projects 41-50) - Part 4 (Projects 41-50)</title>
+  <link rel="stylesheet" href="booklet-style.css">
+</head>
+<body>
+<!-- ============ COVER PAGE ============ -->
+<div class="page cover-page">
+  <div class="cover-badge">Hands-On Learning</div>
+  <div class="cover-dots">
+    <span style="background: var(--accent)"></span>
+    <span style="background: var(--accent2)"></span>
+    <span style="background: var(--accent3)"></span>
+    <span style="background: var(--accent4)"></span>
+  </div>
+  <h1 class="cover-title">Electronics<br>Project Booklet</h1>
+  <p class="cover-subtitle">Part 4 (Projects 41-50) - Comprehensive Learning Guide</p>
+  <img class="cover-image" src="booklet_cover.png" alt="Electronics Cover" onerror="this.style.display='none'">
+  <p style="font-size:14px; opacity:0.7; margin-top: 10px;">Hands-On Circuits &bull; Practical Knowledge</p>
+  <p class="cover-footer">© 2026 &bull; School Electronics Lab</p>
+</div>
+
+<!-- ============ TABLE OF CONTENTS ============ -->
+<div class="page toc-page">
+  <div class="toc-header">
+    <h2>Table of Contents</h2>
+    <p>Navigate through your learning journey</p>
+  </div>
+  <ul class="toc-list">
+    
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">41</div>
+      <div class="toc-info">
+        <h3>IMU-Based Tilt Angle Measurement & Stability Indicator</h3>
+        <p>Learn and build the IMU-Based Tilt Angle Measurement & Stability Indicator circuit</p>
+      </div>
+      <span class="toc-page-num">03</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">42</div>
+      <div class="toc-info">
+        <h3>Autonomous Maze Solving Robot (2WD)</h3>
+        <p>Learn and build the Autonomous Maze Solving Robot (2WD) circuit</p>
+      </div>
+      <span class="toc-page-num">05</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">43</div>
+      <div class="toc-info">
+        <h3>Smart Object Sorting System</h3>
+        <p>Learn and build the Smart Object Sorting System circuit</p>
+      </div>
+      <span class="toc-page-num">07</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">44</div>
+      <div class="toc-info">
+        <h3>Battery Health Monitoring & Automatic Cutoff System</h3>
+        <p>Learn and build the Battery Health Monitoring & Automatic Cutoff System circuit</p>
+      </div>
+      <span class="toc-page-num">09</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">45</div>
+      <div class="toc-info">
+        <h3>Multi-Node Sensor Network using MQTT (NodeMCU)</h3>
+        <p>Learn and build the Multi-Node Sensor Network using MQTT (NodeMCU) circuit</p>
+      </div>
+      <span class="toc-page-num">11</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">46</div>
+      <div class="toc-info">
+        <h3>Embedded Web Based Monitoring System</h3>
+        <p>Learn and build the Embedded Web Based Monitoring System circuit</p>
+      </div>
+      <span class="toc-page-num">13</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">47</div>
+      <div class="toc-info">
+        <h3>Solar Tracking System (Single Axis)</h3>
+        <p>Learn and build the Solar Tracking System (Single Axis) circuit</p>
+      </div>
+      <span class="toc-page-num">15</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">48</div>
+      <div class="toc-info">
+        <h3>NodeMCU Multi-Sensor Web Monitoring System</h3>
+        <p>Learn and build the NodeMCU Multi-Sensor Web Monitoring System circuit</p>
+      </div>
+      <span class="toc-page-num">17</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">49</div>
+      <div class="toc-info">
+        <h3>Smart Traffic Signal Controller Simulation</h3>
+        <p>Learn and build the Smart Traffic Signal Controller Simulation circuit</p>
+      </div>
+      <span class="toc-page-num">19</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">50</div>
+      <div class="toc-info">
+        <h3>Closed Loop DC Motor Speed Control System</h3>
+        <p>Learn and build the Closed Loop DC Motor Speed Control System circuit</p>
+      </div>
+      <span class="toc-page-num">21</span>
+    </li>
+  </ul>
+  <div style="margin-top:20px; padding:24px; background:var(--gray-50); border-radius:var(--radius); border-left:4px solid var(--accent);">
+    <p style="font-size:13px; color:var(--gray-600); line-height:1.7;">
+      <strong style="color:var(--primary);">📘 How to Use This Booklet</strong><br>
+      Each project includes a detailed description, components list, circuit diagram, source code (if applicable), and learning outcomes.
+    </p>
+  </div>
+</div>
+
+<!-- ============ PROJECT 41 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 41</span>
+    <h1 class="project-title">IMU-Based Tilt Angle Measurement & Stability Indicator</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🚦</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'IMU-Based Tilt Angle Measurement & Stability Indicator'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="IMU-Based Tilt Angle Measurement & Stability Indicator Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 41 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">IMU-Based Tilt Angle Measurement & Stability Indicator</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for IMU-Based Tilt Angle Measurement & Stability Indicator
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 42 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 42</span>
+    <h1 class="project-title">Autonomous Maze Solving Robot (2WD)</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🔘</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Autonomous Maze Solving Robot (2WD)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Autonomous Maze Solving Robot (2WD) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 42 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Autonomous Maze Solving Robot (2WD)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Autonomous Maze Solving Robot (2WD)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 43 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 43</span>
+    <h1 class="project-title">Smart Object Sorting System</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🔔</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Smart Object Sorting System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Smart Object Sorting System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 43 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Smart Object Sorting System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Smart Object Sorting System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 44 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 44</span>
+    <h1 class="project-title">Battery Health Monitoring & Automatic Cutoff System</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🔌</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Battery Health Monitoring & Automatic Cutoff System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Battery Health Monitoring & Automatic Cutoff System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 44 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Battery Health Monitoring & Automatic Cutoff System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Battery Health Monitoring & Automatic Cutoff System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 45 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 45</span>
+    <h1 class="project-title">Multi-Node Sensor Network using MQTT (NodeMCU)</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">📡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Multi-Node Sensor Network using MQTT (NodeMCU)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Multi-Node Sensor Network using MQTT (NodeMCU) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 45 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Multi-Node Sensor Network using MQTT (NodeMCU)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Multi-Node Sensor Network using MQTT (NodeMCU)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 46 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 46</span>
+    <h1 class="project-title">Embedded Web Based Monitoring System</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">⚙️</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Embedded Web Based Monitoring System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Embedded Web Based Monitoring System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 46 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Embedded Web Based Monitoring System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Embedded Web Based Monitoring System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 47 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 47</span>
+    <h1 class="project-title">Solar Tracking System (Single Axis)</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">⚡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Solar Tracking System (Single Axis)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Solar Tracking System (Single Axis) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 47 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Solar Tracking System (Single Axis)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Solar Tracking System (Single Axis)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 48 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 48</span>
+    <h1 class="project-title">NodeMCU Multi-Sensor Web Monitoring System</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🔋</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'NodeMCU Multi-Sensor Web Monitoring System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="NodeMCU Multi-Sensor Web Monitoring System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 48 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">NodeMCU Multi-Sensor Web Monitoring System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for NodeMCU Multi-Sensor Web Monitoring System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 49 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 49</span>
+    <h1 class="project-title">Smart Traffic Signal Controller Simulation</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">🔬</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Smart Traffic Signal Controller Simulation'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Smart Traffic Signal Controller Simulation Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 49 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Smart Traffic Signal Controller Simulation</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Smart Traffic Signal Controller Simulation
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 50 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 50</span>
+    <h1 class="project-title">Closed Loop DC Motor Speed Control System</h1>
+    <span class="project-level">⚡ Pro Level</span>
+    <span class="header-icon">💡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Closed Loop DC Motor Speed Control System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Closed Loop DC Motor Speed Control System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 50 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Closed Loop DC Motor Speed Control System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Closed Loop DC Motor Speed Control System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+</body></html>

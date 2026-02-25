@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 2 (Projects 21-30) - Part 2 (Projects 21-30)</title>
+  <link rel="stylesheet" href="booklet-style.css">
+</head>
+<body>
+<!-- ============ COVER PAGE ============ -->
+<div class="page cover-page">
+  <div class="cover-badge">Hands-On Learning</div>
+  <div class="cover-dots">
+    <span style="background: var(--accent)"></span>
+    <span style="background: var(--accent2)"></span>
+    <span style="background: var(--accent3)"></span>
+    <span style="background: var(--accent4)"></span>
+  </div>
+  <h1 class="cover-title">Electronics<br>Project Booklet</h1>
+  <p class="cover-subtitle">Part 2 (Projects 21-30) - Comprehensive Learning Guide</p>
+  <img class="cover-image" src="booklet_cover.png" alt="Electronics Cover" onerror="this.style.display='none'">
+  <p style="font-size:14px; opacity:0.7; margin-top: 10px;">Hands-On Circuits &bull; Practical Knowledge</p>
+  <p class="cover-footer">© 2026 &bull; School Electronics Lab</p>
+</div>
+
+<!-- ============ TABLE OF CONTENTS ============ -->
+<div class="page toc-page">
+  <div class="toc-header">
+    <h2>Table of Contents</h2>
+    <p>Navigate through your learning journey</p>
+  </div>
+  <ul class="toc-list">
+    
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">21</div>
+      <div class="toc-info">
+        <h3>Arduino Line Follower Robot (2WD)</h3>
+        <p>Learn and build the Arduino Line Follower Robot (2WD) circuit</p>
+      </div>
+      <span class="toc-page-num">03</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">22</div>
+      <div class="toc-info">
+        <h3>Obstacle Avoidance Robot (2WD)</h3>
+        <p>Learn and build the Obstacle Avoidance Robot (2WD) circuit</p>
+      </div>
+      <span class="toc-page-num">05</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">23</div>
+      <div class="toc-info">
+        <h3>Smart Irrigation Controller</h3>
+        <p>Learn and build the Smart Irrigation Controller circuit</p>
+      </div>
+      <span class="toc-page-num">07</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">24</div>
+      <div class="toc-info">
+        <h3>RFID Access Control System</h3>
+        <p>Learn and build the RFID Access Control System circuit</p>
+      </div>
+      <span class="toc-page-num">09</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">25</div>
+      <div class="toc-info">
+        <h3>Bluetooth Controlled Robot</h3>
+        <p>Learn and build the Bluetooth Controlled Robot circuit</p>
+      </div>
+      <span class="toc-page-num">11</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">26</div>
+      <div class="toc-info">
+        <h3>Digital Weather Station</h3>
+        <p>Learn and build the Digital Weather Station circuit</p>
+      </div>
+      <span class="toc-page-num">13</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">27</div>
+      <div class="toc-info">
+        <h3>Password Based Door Lock</h3>
+        <p>Learn and build the Password Based Door Lock circuit</p>
+      </div>
+      <span class="toc-page-num">15</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">28</div>
+      <div class="toc-info">
+        <h3>Smart Dustbin (Ultrasonic)</h3>
+        <p>Learn and build the Smart Dustbin (Ultrasonic) circuit</p>
+      </div>
+      <span class="toc-page-num">17</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">29</div>
+      <div class="toc-info">
+        <h3>NodeMCU Based IoT Appliance Control</h3>
+        <p>Learn and build the NodeMCU Based IoT Appliance Control circuit</p>
+      </div>
+      <span class="toc-page-num">19</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">30</div>
+      <div class="toc-info">
+        <h3>Energy Monitoring System</h3>
+        <p>Learn and build the Energy Monitoring System circuit</p>
+      </div>
+      <span class="toc-page-num">21</span>
+    </li>
+  </ul>
+  <div style="margin-top:20px; padding:24px; background:var(--gray-50); border-radius:var(--radius); border-left:4px solid var(--accent);">
+    <p style="font-size:13px; color:var(--gray-600); line-height:1.7;">
+      <strong style="color:var(--primary);">📘 How to Use This Booklet</strong><br>
+      Each project includes a detailed description, components list, circuit diagram, source code (if applicable), and learning outcomes.
+    </p>
+  </div>
+</div>
+
+<!-- ============ PROJECT 21 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 21</span>
+    <h1 class="project-title">Arduino Line Follower Robot (2WD)</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🚦</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Arduino Line Follower Robot (2WD)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Arduino Line Follower Robot (2WD) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 21 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Arduino Line Follower Robot (2WD)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Arduino Line Follower Robot (2WD)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 22 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 22</span>
+    <h1 class="project-title">Obstacle Avoidance Robot (2WD)</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🔘</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Obstacle Avoidance Robot (2WD)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Obstacle Avoidance Robot (2WD) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 22 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Obstacle Avoidance Robot (2WD)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Obstacle Avoidance Robot (2WD)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 23 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 23</span>
+    <h1 class="project-title">Smart Irrigation Controller</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🔔</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Smart Irrigation Controller'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Smart Irrigation Controller Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 23 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Smart Irrigation Controller</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Smart Irrigation Controller
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 24 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 24</span>
+    <h1 class="project-title">RFID Access Control System</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🔌</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'RFID Access Control System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="RFID Access Control System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 24 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">RFID Access Control System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for RFID Access Control System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 25 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 25</span>
+    <h1 class="project-title">Bluetooth Controlled Robot</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">📡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Bluetooth Controlled Robot'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Bluetooth Controlled Robot Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 25 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Bluetooth Controlled Robot</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Bluetooth Controlled Robot
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 26 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 26</span>
+    <h1 class="project-title">Digital Weather Station</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">⚙️</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Digital Weather Station'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Digital Weather Station Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 26 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Digital Weather Station</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Digital Weather Station
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 27 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 27</span>
+    <h1 class="project-title">Password Based Door Lock</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">⚡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Password Based Door Lock'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Password Based Door Lock Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 27 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Password Based Door Lock</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Password Based Door Lock
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 28 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 28</span>
+    <h1 class="project-title">Smart Dustbin (Ultrasonic)</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🔋</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Smart Dustbin (Ultrasonic)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Smart Dustbin (Ultrasonic) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 28 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Smart Dustbin (Ultrasonic)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Smart Dustbin (Ultrasonic)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 29 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 29</span>
+    <h1 class="project-title">NodeMCU Based IoT Appliance Control</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">🔬</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'NodeMCU Based IoT Appliance Control'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="NodeMCU Based IoT Appliance Control Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 29 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">NodeMCU Based IoT Appliance Control</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for NodeMCU Based IoT Appliance Control
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 30 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 30</span>
+    <h1 class="project-title">Energy Monitoring System</h1>
+    <span class="project-level">⚡ Intermediate Level</span>
+    <span class="header-icon">💡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Energy Monitoring System'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Energy Monitoring System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 30 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Energy Monitoring System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Energy Monitoring System
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+</body></html>

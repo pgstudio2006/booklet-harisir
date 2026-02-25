@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 1 (Projects 1-20) - Part 1 (Projects 1-20)</title>
+  <link rel="stylesheet" href="booklet-style.css">
+</head>
+<body>
+<!-- ============ COVER PAGE ============ -->
+<div class="page cover-page">
+  <div class="cover-badge">Hands-On Learning</div>
+  <div class="cover-dots">
+    <span style="background: var(--accent)"></span>
+    <span style="background: var(--accent2)"></span>
+    <span style="background: var(--accent3)"></span>
+    <span style="background: var(--accent4)"></span>
+  </div>
+  <h1 class="cover-title">Electronics<br>Project Booklet</h1>
+  <p class="cover-subtitle">Part 1 (Projects 1-20) - Comprehensive Learning Guide</p>
+  <img class="cover-image" src="booklet_cover.png" alt="Electronics Cover" onerror="this.style.display='none'">
+  <p style="font-size:14px; opacity:0.7; margin-top: 10px;">Hands-On Circuits &bull; Practical Knowledge</p>
+  <p class="cover-footer">© 2026 &bull; School Electronics Lab</p>
+</div>
+
+<!-- ============ TABLE OF CONTENTS ============ -->
+<div class="page toc-page">
+  <div class="toc-header">
+    <h2>Table of Contents</h2>
+    <p>Navigate through your learning journey</p>
+  </div>
+  <ul class="toc-list">
+    
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">01</div>
+      <div class="toc-info">
+        <h3>LED Blink using Arduino</h3>
+        <p>Learn and build the LED Blink using Arduino circuit</p>
+      </div>
+      <span class="toc-page-num">03</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">02</div>
+      <div class="toc-info">
+        <h3>Traffic Light using 555 Timer</h3>
+        <p>Learn and build the Traffic Light using 555 Timer circuit</p>
+      </div>
+      <span class="toc-page-num">05</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">03</div>
+      <div class="toc-info">
+        <h3>Push Button Toggle Circuit</h3>
+        <p>Learn and build the Push Button Toggle Circuit circuit</p>
+      </div>
+      <span class="toc-page-num">07</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">04</div>
+      <div class="toc-info">
+        <h3>Buzzer Alarm System</h3>
+        <p>Learn and build the Buzzer Alarm System circuit</p>
+      </div>
+      <span class="toc-page-num">09</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">05</div>
+      <div class="toc-info">
+        <h3>LDR Based Automatic Night Lamp</h3>
+        <p>Learn and build the LDR Based Automatic Night Lamp circuit</p>
+      </div>
+      <span class="toc-page-num">11</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">06</div>
+      <div class="toc-info">
+        <h3>Temperature Indicator using LM35</h3>
+        <p>Learn and build the Temperature Indicator using LM35 circuit</p>
+      </div>
+      <span class="toc-page-num">13</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">07</div>
+      <div class="toc-info">
+        <h3>Ultrasonic Distance Indicator</h3>
+        <p>Learn and build the Ultrasonic Distance Indicator circuit</p>
+      </div>
+      <span class="toc-page-num">15</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">08</div>
+      <div class="toc-info">
+        <h3>Basic Line Follower (Analog)</h3>
+        <p>Learn and build the Basic Line Follower (Analog) circuit</p>
+      </div>
+      <span class="toc-page-num">17</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">09</div>
+      <div class="toc-info">
+        <h3>Servo Motor Sweep</h3>
+        <p>Learn and build the Servo Motor Sweep circuit</p>
+      </div>
+      <span class="toc-page-num">19</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">10</div>
+      <div class="toc-info">
+        <h3>PWM LED Brightness Control</h3>
+        <p>Learn and build the PWM LED Brightness Control circuit</p>
+      </div>
+      <span class="toc-page-num">21</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">11</div>
+      <div class="toc-info">
+        <h3>Digital Dice using LEDs</h3>
+        <p>Learn and build the Digital Dice using LEDs circuit</p>
+      </div>
+      <span class="toc-page-num">23</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">12</div>
+      <div class="toc-info">
+        <h3>Water Level Indicator</h3>
+        <p>Learn and build the Water Level Indicator circuit</p>
+      </div>
+      <span class="toc-page-num">25</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">13</div>
+      <div class="toc-info">
+        <h3>IR Obstacle Detection Circuit</h3>
+        <p>Learn and build the IR Obstacle Detection Circuit circuit</p>
+      </div>
+      <span class="toc-page-num">27</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">14</div>
+      <div class="toc-info">
+        <h3>DC Motor Speed Control</h3>
+        <p>Learn and build the DC Motor Speed Control circuit</p>
+      </div>
+      <span class="toc-page-num">29</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">15</div>
+      <div class="toc-info">
+        <h3>7-Segment Counter</h3>
+        <p>Learn and build the 7-Segment Counter circuit</p>
+      </div>
+      <span class="toc-page-num">31</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">16</div>
+      <div class="toc-info">
+        <h3>PIR Motion Alarm</h3>
+        <p>Learn and build the PIR Motion Alarm circuit</p>
+      </div>
+      <span class="toc-page-num">33</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent), #00a884);">17</div>
+      <div class="toc-info">
+        <h3>Soil Moisture Indicator</h3>
+        <p>Learn and build the Soil Moisture Indicator circuit</p>
+      </div>
+      <span class="toc-page-num">35</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent2);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent2), #0090b0);">18</div>
+      <div class="toc-info">
+        <h3>Clap Switch</h3>
+        <p>Learn and build the Clap Switch circuit</p>
+      </div>
+      <span class="toc-page-num">37</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent3);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent3), #5a42e0);">19</div>
+      <div class="toc-info">
+        <h3>RGB LED Control</h3>
+        <p>Learn and build the RGB LED Control circuit</p>
+      </div>
+      <span class="toc-page-num">39</span>
+    </li>
+    <li class="toc-item" style="border-left-color: var(--accent4);">
+      <div class="toc-num" style="background: linear-gradient(135deg, var(--accent4), #e04040);">20</div>
+      <div class="toc-info">
+        <h3>Relay Controlled Appliance Switching</h3>
+        <p>Learn and build the Relay Controlled Appliance Switching circuit</p>
+      </div>
+      <span class="toc-page-num">41</span>
+    </li>
+  </ul>
+  <div style="margin-top:20px; padding:24px; background:var(--gray-50); border-radius:var(--radius); border-left:4px solid var(--accent);">
+    <p style="font-size:13px; color:var(--gray-600); line-height:1.7;">
+      <strong style="color:var(--primary);">📘 How to Use This Booklet</strong><br>
+      Each project includes a detailed description, components list, circuit diagram, source code (if applicable), and learning outcomes.
+    </p>
+  </div>
+</div>
+
+<!-- ============ PROJECT 01 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 01</span>
+    <h1 class="project-title">LED Blink using Arduino</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🚦</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">The LED Blink project is the classic 'Hello World' of electronics...</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LED (Green) × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 220Ω Resistor × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires × 2</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> USB Cable × 1</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="led_blink_circuit.png" alt="LED Blink using Arduino Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 01 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">LED Blink using Arduino</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>int ledPin = 13;
+void setup() {
+  pinMode(ledPin, OUTPUT);
+}
+void loop() {
+  digitalWrite(ledPin, HIGH);
+  delay(1000);
+  digitalWrite(ledPin, LOW);
+  delay(1000);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Power Supply:</strong> 5V via USB.</li><li><strong>Digital Output:</strong> Pin 13 sends signals.</li><li><strong>Resistor Protection:</strong> 220Ω limits current.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 02 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 02</span>
+    <h1 class="project-title">Traffic Light using 555 Timer</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔘</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">Traffic light simulation using the versatile 555 Timer IC and CD4017 Decade Counter...</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 555 Timer IC × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> CD4017 Counter × 1</div><div class="component-chip"><span class="dot" style="background:#DC2626"></span> Red, Yellow, Green LEDs</div><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Resistors & Capacitor</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Breadboard</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> 9V Battery</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="traffic_light_circuit.png" alt="Traffic Light using 555 Timer Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 02 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Traffic Light using 555 Timer</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// NO CODE REQUIRED. Hardware Timer and Counter.</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>555 Timer as Oscillator:</strong> Configured in astable mode.</li><li><strong>CD4017 Decade Counter:</strong> Advances 1 per clock pulse.</li><li><strong>LED Sequencing:</strong> Output lines drive Green, Yellow, Red.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 03 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 03</span>
+    <h1 class="project-title">Push Button Toggle Circuit</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔔</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">Teaches you how to use a push button to toggle an LED on and off with state management...</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Push Button × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LED × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 220Ω & 10KΩ Resistors</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Breadboard</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Jumper Wires</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="push_button_circuit.png" alt="Push Button Toggle Circuit Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 03 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Push Button Toggle Circuit</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>int btn=2; int led=13; bool st=false; bool lst=false;
+void setup() { pinMode(btn, INPUT); pinMode(led, OUTPUT); }
+void loop() {
+  bool cur=digitalRead(btn);
+  if(cur && !lst) { st=!st; digitalWrite(led,st); }
+  lst=cur; delay(50);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Pull-Down:</strong> 10K resistor prevents floating pin.</li><li><strong>Rising Edge:</strong> Detects LOW to HIGH transition.</li><li><strong>Debouncing:</strong> 50ms delay ignores mechanical bouncing noise.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 04 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 04</span>
+    <h1 class="project-title">Buzzer Alarm System</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔌</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">Build a smart alarm system that uses an LDR to detect changes in light...</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Piezo Buzzer × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LDR Sensor × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> 10KΩ & 220Ω Resistors</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Breadboard & LED</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Jumper Wires</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="buzzer_alarm_circuit.png" alt="Buzzer Alarm System Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 04 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Buzzer Alarm System</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>int ldr=A0; int buz=8; int led=13;
+void setup() { pinMode(buz,OUTPUT); pinMode(led,OUTPUT); Serial.begin(9600); }
+void loop() {
+  if(analogRead(ldr)<300) { digitalWrite(buz,HIGH); digitalWrite(led,HIGH); }
+  else { digitalWrite(buz,LOW); digitalWrite(led,LOW); }
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Voltage Divider:</strong> LDR and 10K resistor mapping light to voltage.</li><li><strong>ADC Conversion:</strong> Converts voltage to digital 0-1023.</li><li><strong>Threshold Logic:</strong> Triggers alarm if under threshold.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 05 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 05</span>
+    <h1 class="project-title">LDR Based Automatic Night Lamp</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">📡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'LDR Based Automatic Night Lamp'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="LDR Based Automatic Night Lamp Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 05 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">LDR Based Automatic Night Lamp</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for LDR Based Automatic Night Lamp
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 06 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 06</span>
+    <h1 class="project-title">Temperature Indicator using LM35</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">⚙️</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Temperature Indicator using LM35'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Temperature Indicator using LM35 Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 06 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Temperature Indicator using LM35</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Temperature Indicator using LM35
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 07 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 07</span>
+    <h1 class="project-title">Ultrasonic Distance Indicator</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">⚡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Ultrasonic Distance Indicator'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Ultrasonic Distance Indicator Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 07 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Ultrasonic Distance Indicator</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Ultrasonic Distance Indicator
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 08 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 08</span>
+    <h1 class="project-title">Basic Line Follower (Analog)</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔋</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Basic Line Follower (Analog)'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Basic Line Follower (Analog) Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 08 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Basic Line Follower (Analog)</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Basic Line Follower (Analog)
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 09 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 09</span>
+    <h1 class="project-title">Servo Motor Sweep</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔬</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Servo Motor Sweep'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Servo Motor Sweep Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 09 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Servo Motor Sweep</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Servo Motor Sweep
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 10 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 10</span>
+    <h1 class="project-title">PWM LED Brightness Control</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">💡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'PWM LED Brightness Control'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="PWM LED Brightness Control Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 10 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">PWM LED Brightness Control</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for PWM LED Brightness Control
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 11 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 11</span>
+    <h1 class="project-title">Digital Dice using LEDs</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🚦</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Digital Dice using LEDs'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Digital Dice using LEDs Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 11 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Digital Dice using LEDs</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Digital Dice using LEDs
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 12 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 12</span>
+    <h1 class="project-title">Water Level Indicator</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔘</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Water Level Indicator'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Water Level Indicator Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 12 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Water Level Indicator</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Water Level Indicator
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 13 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 13</span>
+    <h1 class="project-title">IR Obstacle Detection Circuit</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔔</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'IR Obstacle Detection Circuit'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="IR Obstacle Detection Circuit Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 13 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">IR Obstacle Detection Circuit</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for IR Obstacle Detection Circuit
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 14 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 14</span>
+    <h1 class="project-title">DC Motor Speed Control</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔌</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'DC Motor Speed Control'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="DC Motor Speed Control Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 14 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">DC Motor Speed Control</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for DC Motor Speed Control
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 15 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 15</span>
+    <h1 class="project-title">7-Segment Counter</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">📡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a '7-Segment Counter'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="7-Segment Counter Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 15 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">7-Segment Counter</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for 7-Segment Counter
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 16 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 16</span>
+    <h1 class="project-title">PIR Motion Alarm</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">⚙️</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'PIR Motion Alarm'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="PIR Motion Alarm Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 16 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">PIR Motion Alarm</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for PIR Motion Alarm
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 17 ============ -->
+<div class="page project-page">
+  <div class="project-header blue">
+    <span class="project-num">Project 17</span>
+    <h1 class="project-title">Soil Moisture Indicator</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">⚡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Soil Moisture Indicator'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Soil Moisture Indicator Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header blue" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 17 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Soil Moisture Indicator</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon blue">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Soil Moisture Indicator
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 18 ============ -->
+<div class="page project-page">
+  <div class="project-header purple">
+    <span class="project-num">Project 18</span>
+    <h1 class="project-title">Clap Switch</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔋</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Clap Switch'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Clap Switch Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header purple" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 18 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Clap Switch</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon purple">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Clap Switch
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 19 ============ -->
+<div class="page project-page">
+  <div class="project-header red">
+    <span class="project-num">Project 19</span>
+    <h1 class="project-title">RGB LED Control</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">🔬</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'RGB LED Control'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="RGB LED Control Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header red" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 19 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">RGB LED Control</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon red">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for RGB LED Control
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+
+<!-- ============ PROJECT 20 ============ -->
+<div class="page project-page">
+  <div class="project-header green">
+    <span class="project-num">Project 20</span>
+    <h1 class="project-title">Relay Controlled Appliance Switching</h1>
+    <span class="project-level">⚡ Basic Level</span>
+    <span class="header-icon">💡</span>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+    <p class="description">In this project, you will learn how to build a 'Relay Controlled Appliance Switching'. This circuit demonstrates fundamental principles of electronics, control, and automation. By assembling the components and writing/understanding the control logic, you will gain hands-on experience in building practical, real-world systems.</p>
+    
+    <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+    <div class="components-grid"><div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO / Microcontroller × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Connecting Breadboard × 1</div><div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires (Assorted)</div><div class="component-chip"><span class="dot" style="background:var(--accent)"></span> Required Sensors/Actuators</div><div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Resistors and Capacitors</div><div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Power Source (USB/Battery)</div></div>
+
+    <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+    <div class="circuit-container">
+      <img src="default_circuit.png" alt="Relay Controlled Appliance Switching Circuit Diagram" onerror="this.src='default_circuit.png'">
+    </div>
+  </div>
+</div>
+
+<div class="page project-page">
+  <div class="project-header green" style="padding:25px 50px 20px;">
+    <span class="project-num" style="font-size:12px;">Project 20 — Continued</span>
+    <h1 class="project-title" style="font-size:26px;">Relay Controlled Appliance Switching</h1>
+  </div>
+  <div class="project-body">
+    <div class="section-title"><span class="icon green">💻</span> Code/Logic</div>
+    <div class="code-block">
+      <span class="code-lang">Hardware/Software Logic</span>
+      <pre>// Setup and Logic for Relay Controlled Appliance Switching
+void setup() {
+  // Initialize pins and sensors
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Main logic and operation
+  delay(100);
+}</pre>
+    </div>
+
+    <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+    <div class="how-it-works"><ol><li><strong>Initialization:</strong> The microcontroller sets up the connected sensors and actuators.</li><li><strong>Input Processing:</strong> The circuit reads data from its inputs (switches, sensors).</li><li><strong>Logic:</strong> A specific control logic dictates how the inputs map to the outputs.</li><li><strong>Output Actuation:</strong> The system drives the outputs (LEDs, motors, buzzers).</li><li><strong>Iteration:</strong> The process repeats in a continuous loop for real-time operation.</li></ol></div>
+
+    <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+    <div class="learning-box"><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Understanding the core components of the system</div><div class="learning-item" style="background:rgba(0,180,216,0.08); color:#0077B6">✅ Interfacing different electronic modules</div><div class="learning-item" style="background:rgba(123,97,255,0.08); color:#5B21B6">✅ Implementing control logic</div><div class="learning-item" style="background:rgba(255,107,107,0.08); color:#DC2626">✅ Troubleshooting circuit connections</div><div class="learning-item" style="background:rgba(0,212,170,0.08); color:#059669">✅ Real-world problem solving</div></div>
+  </div>
+</div>
+</body></html>

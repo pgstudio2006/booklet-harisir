@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electronics Project Booklet</title>
+  <link rel="stylesheet" href="booklet-style.css">
+</head>
+
+<body>
+
+  <!-- ============ COVER PAGE ============ -->
+  <div class="page cover-page">
+    <div class="cover-badge">Hands-On Learning</div>
+    <div class="cover-dots">
+      <span style="background: var(--accent)"></span>
+      <span style="background: var(--accent2)"></span>
+      <span style="background: var(--accent3)"></span>
+      <span style="background: var(--accent4)"></span>
+    </div>
+    <h1 class="cover-title">Electronics<br>Project Booklet</h1>
+    <p class="cover-subtitle">A Step-by-Step Guide to Building Real-World Circuits</p>
+    <img class="cover-image" src="booklet_cover.png" alt="Electronics Cover">
+    <p style="font-size:14px; opacity:0.7; margin-top: 10px;">Basic Level &bull; 4 Projects &bull; Complete Guide</p>
+    <p class="cover-footer">© 2026 &bull; School Electronics Lab</p>
+  </div>
+
+  <!-- ============ TABLE OF CONTENTS ============ -->
+  <div class="page toc-page">
+    <div class="toc-header">
+      <h2>Table of Contents</h2>
+      <p>Navigate through your learning journey</p>
+    </div>
+    <ul class="toc-list">
+      <li class="toc-item">
+        <div class="toc-num">01</div>
+        <div class="toc-info">
+          <h3>LED Blink using Arduino</h3>
+          <p>Learn the basics of Arduino programming by blinking an LED</p>
+        </div>
+        <span class="toc-page-num">03</span>
+      </li>
+      <li class="toc-item">
+        <div class="toc-num">02</div>
+        <div class="toc-info">
+          <h3>Traffic Light using 555 Timer</h3>
+          <p>Build a traffic light sequence using the iconic 555 Timer IC</p>
+        </div>
+        <span class="toc-page-num">05</span>
+      </li>
+      <li class="toc-item">
+        <div class="toc-num">03</div>
+        <div class="toc-info">
+          <h3>Push Button Toggle Circuit</h3>
+          <p>Create an interactive toggle switch with debouncing logic</p>
+        </div>
+        <span class="toc-page-num">07</span>
+      </li>
+      <li class="toc-item">
+        <div class="toc-num">04</div>
+        <div class="toc-info">
+          <h3>Buzzer Alarm System</h3>
+          <p>Design a light-triggered alarm using LDR and buzzer</p>
+        </div>
+        <span class="toc-page-num">09</span>
+      </li>
+    </ul>
+    <div
+      style="margin-top:40px; padding:24px; background:var(--gray-50); border-radius:var(--radius); border-left:4px solid var(--accent);">
+      <p style="font-size:13px; color:var(--gray-600); line-height:1.7;">
+        <strong style="color:var(--primary);">📘 How to Use This Booklet</strong><br>
+        Each project includes a detailed description, a complete list of components, a professional circuit diagram, the
+        full source code (where applicable), a step-by-step explanation, and key learning outcomes. Follow the projects
+        in order for the best learning experience.
+      </p>
+    </div>
+    <span class="page-number">02</span>
+  </div>
+
+  <!-- ============ PROJECT 1: LED BLINK ============ -->
+  <div class="page project-page">
+    <div class="project-header green">
+      <span class="project-num">Project 01</span>
+      <h1 class="project-title">LED Blink using Arduino</h1>
+      <span class="project-level">⚡ Basic Level</span>
+      <span class="header-icon">💡</span>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon green">📝</span> Project Description</div>
+      <p class="description">
+        The LED Blink project is the classic "Hello World" of electronics and Arduino programming. In this project, you
+        will learn how to connect an LED to an Arduino UNO board and write a simple program to make it blink on and off
+        at regular intervals. This foundational project introduces you to digital output pins, basic circuit
+        construction on a breadboard, and the Arduino IDE. Understanding this project is essential as it forms the
+        building block for all future Arduino-based projects.
+      </p>
+
+      <div class="section-title"><span class="icon green">🔧</span> Components Required</div>
+      <div class="components-grid">
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LED (Green) × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 220Ω Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> Breadboard × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires × 2</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> USB Cable × 1</div>
+      </div>
+
+      <div class="section-title"><span class="icon green">⚡</span> Circuit Diagram</div>
+      <div class="circuit-container">
+        <img src="led_blink_circuit.png" alt="LED Blink Circuit Diagram">
+        <p class="circuit-label">Fig 1.1 — Arduino UNO connected to LED via Pin 13 with 220Ω resistor</p>
+      </div>
+
+      <div class="section-title"><span class="icon green">💻</span> Arduino Code</div>
+      <div class="code-block">
+        <span class="code-lang">Arduino C++</span>
+        <pre><span class="comment">// LED Blink — Project 01</span>
+<span class="comment">// Blinks an LED connected to Pin 13</span>
+
+<span class="keyword">int</span> ledPin = <span class="number">13</span>;  <span class="comment">// LED connected to digital pin 13</span>
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  <span class="function">pinMode</span>(ledPin, <span class="number">OUTPUT</span>);  <span class="comment">// Set pin 13 as output</span>
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  <span class="function">digitalWrite</span>(ledPin, <span class="number">HIGH</span>);  <span class="comment">// Turn LED ON</span>
+  <span class="function">delay</span>(<span class="number">1000</span>);                 <span class="comment">// Wait 1 second</span>
+  <span class="function">digitalWrite</span>(ledPin, <span class="number">LOW</span>);   <span class="comment">// Turn LED OFF</span>
+  <span class="function">delay</span>(<span class="number">1000</span>);                 <span class="comment">// Wait 1 second</span>
+}</pre>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">03</span>
+  </div>
+
+  <!-- ============ PROJECT 1 CONTINUED ============ -->
+  <div class="page project-page">
+    <div class="project-header green" style="padding:25px 50px 20px;">
+      <span class="project-num" style="font-size:12px;">Project 01 — Continued</span>
+      <h1 class="project-title" style="font-size:26px;">LED Blink using Arduino</h1>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon green">⚙️</span> How It Works</div>
+      <div class="how-it-works">
+        <ol>
+          <li><strong>Power Supply:</strong> The Arduino UNO is powered via the USB cable connected to your computer. It
+            provides 5V power to the circuit.</li>
+          <li><strong>Digital Output:</strong> Pin 13 is configured as an OUTPUT in the <code>setup()</code> function.
+            This tells the Arduino to send voltage through this pin.</li>
+          <li><strong>HIGH Signal:</strong> When <code>digitalWrite(ledPin, HIGH)</code> is called, the Arduino sends 5V
+            to pin 13, causing current to flow through the 220Ω resistor and the LED, lighting it up.</li>
+          <li><strong>LOW Signal:</strong> When <code>digitalWrite(ledPin, LOW)</code> is called, the pin goes to 0V and
+            the LED turns off.</li>
+          <li><strong>Resistor Protection:</strong> The 220Ω resistor limits the current flowing through the LED
+            (typically ~20mA), preventing it from burning out.</li>
+          <li><strong>Loop Function:</strong> The <code>loop()</code> function repeats forever, creating the continuous
+            blinking pattern with a 1-second interval.</li>
+        </ol>
+      </div>
+
+      <div class="section-title" style="margin-top:24px;"><span class="icon green">🎯</span> Key Learning Outcomes</div>
+      <div class="learning-box">
+        <div class="learning-item g">✅ Understanding digital pins (HIGH/LOW)</div>
+        <div class="learning-item g">✅ Basic Arduino IDE and code uploading</div>
+        <div class="learning-item g">✅ Circuit building on a breadboard</div>
+        <div class="learning-item g">✅ Role of resistors in LED circuits</div>
+        <div class="learning-item g">✅ Using the delay() function for timing</div>
+        <div class="learning-item g">✅ setup() and loop() structure</div>
+      </div>
+
+      <div
+        style="margin-top:28px; padding:20px 24px; background:linear-gradient(135deg, rgba(0,212,170,0.06), rgba(0,180,216,0.06)); border-radius:var(--radius); border:1px solid rgba(0,212,170,0.15);">
+        <p style="font-size:14px; font-weight:700; color:var(--primary); margin-bottom:8px;">💡 Try This Challenge!</p>
+        <p style="font-size:12.5px; color:var(--gray-600); line-height:1.7;">
+          Modify the code to create different blinking patterns! Try changing the delay values to make the LED blink
+          faster or slower. Can you make it blink in a Morse code pattern for "SOS" (three short, three long, three
+          short)?
+        </p>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">04</span>
+  </div>
+
+  <!-- ============ PROJECT 2: TRAFFIC LIGHT ============ -->
+  <div class="page project-page">
+    <div class="project-header blue">
+      <span class="project-num">Project 02</span>
+      <h1 class="project-title">Traffic Light using 555 Timer</h1>
+      <span class="project-level">⚡ Basic Level</span>
+      <span class="header-icon">🚦</span>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon blue">📝</span> Project Description</div>
+      <p class="description">
+        In this project, you will build a traffic light simulation using the versatile 555 Timer IC — one of the most
+        popular integrated circuits in electronics history. The circuit sequentially lights up Red, Yellow, and Green
+        LEDs, mimicking a real traffic signal. Unlike microcontroller-based projects, this uses pure analog/digital
+        electronics, teaching you about timing circuits, oscillators, and sequential logic without any programming
+        required.
+      </p>
+
+      <div class="section-title"><span class="icon blue">🔧</span> Components Required</div>
+      <div class="components-grid">
+        <div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 555 Timer IC × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> CD4017 Decade Counter ×
+          1</div>
+        <div class="component-chip"><span class="dot" style="background:#DC2626"></span> Red LED × 1</div>
+        <div class="component-chip"><span class="dot" style="background:#EAB308"></span> Yellow LED × 1</div>
+        <div class="component-chip"><span class="dot" style="background:#16A34A"></span> Green LED × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> 220Ω Resistor × 3</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent)"></span> 1KΩ Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> 10µF Capacitor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> 9V Battery + Clip × 1
+        </div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Breadboard × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Jumper Wires</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-600)"></span> 100KΩ Potentiometer × 1
+        </div>
+      </div>
+
+      <div class="section-title"><span class="icon blue">⚡</span> Circuit Diagram</div>
+      <div class="circuit-container">
+        <img src="traffic_light_circuit.png" alt="Traffic Light Circuit Diagram">
+        <p class="circuit-label">Fig 2.1 — 555 Timer with CD4017 Decade Counter driving 3 LEDs in sequence</p>
+      </div>
+
+      <div
+        style="padding:16px 20px; background:rgba(0,180,216,0.06); border-radius:var(--radius-sm); border:1px solid rgba(0,180,216,0.15); margin-bottom:20px;">
+        <p style="font-size:13px; font-weight:600; color:var(--primary); margin-bottom:4px;">⚠️ No Code Required</p>
+        <p style="font-size:12px; color:var(--gray-600); line-height:1.6;">This project uses a 555 Timer IC and a CD4017
+          Decade Counter IC — no microcontroller or programming needed. The timing is entirely hardware-based!</p>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">05</span>
+  </div>
+
+  <!-- ============ PROJECT 2 CONTINUED ============ -->
+  <div class="page project-page">
+    <div class="project-header blue" style="padding:25px 50px 20px;">
+      <span class="project-num" style="font-size:12px;">Project 02 — Continued</span>
+      <h1 class="project-title" style="font-size:26px;">Traffic Light using 555 Timer</h1>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon blue">⚙️</span> How It Works</div>
+      <div class="how-it-works">
+        <ol>
+          <li><strong>555 Timer as Oscillator:</strong> The 555 Timer IC is configured in astable mode. It generates a
+            continuous square wave signal (clock pulse) whose frequency is determined by the resistors (R1, R2) and
+            capacitor (C1). Adjusting the 100KΩ potentiometer changes the speed of the traffic light cycle.</li>
+          <li><strong>CD4017 Decade Counter:</strong> Each clock pulse from the 555 Timer advances the CD4017's output
+            by one. The CD4017 has 10 outputs (Q0–Q9) that go HIGH sequentially, one at a time. We use Q0, Q1, and Q2
+            (or grouped outputs) to drive the three LEDs.</li>
+          <li><strong>LED Sequencing:</strong> Q0 lights the Green LED, Q1 lights the Yellow LED, and Q2 lights the Red
+            LED. The reset pin is connected to Q3, so after 3 outputs the counter resets back to Q0, creating the
+            repeating cycle: Green → Yellow → Red → Green.</li>
+          <li><strong>Current Limiting:</strong> Each LED has a 220Ω resistor to limit current flow and protect the LEDs
+            from burning out.</li>
+          <li><strong>Power Supply:</strong> The circuit runs on a 9V battery. Both the 555 and CD4017 ICs operate
+            within this voltage range.</li>
+          <li><strong>Timing Control:</strong> By adjusting the potentiometer, you can change how long each light stays
+            on — from very fast blinking to slow 3-4 second intervals, just like a real traffic signal.</li>
+        </ol>
+      </div>
+
+      <div class="section-title" style="margin-top:24px;"><span class="icon blue">🎯</span> Key Learning Outcomes</div>
+      <div class="learning-box">
+        <div class="learning-item b">✅ 555 Timer IC astable mode operation</div>
+        <div class="learning-item b">✅ Sequential logic with decade counters</div>
+        <div class="learning-item b">✅ Clock pulse generation and timing</div>
+        <div class="learning-item b">✅ IC pin configurations and datasheets</div>
+        <div class="learning-item b">✅ Hardware-based sequencing (no code!)</div>
+        <div class="learning-item b">✅ Using potentiometers for variable timing</div>
+      </div>
+
+      <div
+        style="margin-top:28px; padding:20px 24px; background:linear-gradient(135deg, rgba(0,180,216,0.06), rgba(0,212,170,0.06)); border-radius:var(--radius); border:1px solid rgba(0,180,216,0.15);">
+        <p style="font-size:14px; font-weight:700; color:var(--primary); margin-bottom:8px;">💡 Try This Challenge!</p>
+        <p style="font-size:12.5px; color:var(--gray-600); line-height:1.7;">
+          Can you modify the circuit to have the Red LED stay on longer than the Green and Yellow LEDs? Hint: Use
+          additional diodes and resistors to create different timing for each output. You could also try adding a
+          pedestrian crossing button!
+        </p>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">06</span>
+  </div>
+
+  <!-- ============ PROJECT 3: PUSH BUTTON TOGGLE ============ -->
+  <div class="page project-page">
+    <div class="project-header purple">
+      <span class="project-num">Project 03</span>
+      <h1 class="project-title">Push Button Toggle Circuit</h1>
+      <span class="project-level">⚡ Basic Level</span>
+      <span class="header-icon">🔘</span>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon purple">📝</span> Project Description</div>
+      <p class="description">
+        This project teaches you how to use a push button to toggle an LED on and off — press once to turn it on, press
+        again to turn it off. Unlike a simple momentary switch, this project introduces the concept of state management
+        and switch debouncing. You will learn how mechanical switches produce electrical noise (bouncing) and how to
+        handle it in code to create reliable, clean button responses. This is a critical skill used in almost every
+        interactive electronic device.
+      </p>
+
+      <div class="section-title"><span class="icon purple">🔧</span> Components Required</div>
+      <div class="components-grid">
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> Push Button × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LED (Any Color) × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> 220Ω Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> 10KΩ Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> Breadboard × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Jumper Wires × 4</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-600)"></span> USB Cable × 1</div>
+      </div>
+
+      <div class="section-title"><span class="icon purple">⚡</span> Circuit Diagram</div>
+      <div class="circuit-container">
+        <img src="push_button_circuit.png" alt="Push Button Toggle Circuit Diagram">
+        <p class="circuit-label">Fig 3.1 — Push button with pull-down resistor and LED on Arduino UNO</p>
+      </div>
+
+      <div class="section-title"><span class="icon purple">💻</span> Arduino Code</div>
+      <div class="code-block">
+        <span class="code-lang">Arduino C++</span>
+        <pre><span class="comment">// Push Button Toggle — Project 03</span>
+<span class="keyword">int</span> buttonPin = <span class="number">2</span>;    <span class="comment">// Button on pin 2</span>
+<span class="keyword">int</span> ledPin = <span class="number">13</span>;       <span class="comment">// LED on pin 13</span>
+<span class="keyword">bool</span> ledState = <span class="number">false</span>;
+<span class="keyword">bool</span> lastButton = <span class="number">false</span>;
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  <span class="function">pinMode</span>(buttonPin, <span class="number">INPUT</span>);
+  <span class="function">pinMode</span>(ledPin, <span class="number">OUTPUT</span>);
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  <span class="keyword">bool</span> current = <span class="function">digitalRead</span>(buttonPin);
+  <span class="keyword">if</span> (current && !lastButton) {
+    ledState = !ledState;  <span class="comment">// Toggle state</span>
+    <span class="function">digitalWrite</span>(ledPin, ledState);
+  }
+  lastButton = current;
+  <span class="function">delay</span>(<span class="number">50</span>);  <span class="comment">// Debounce delay</span>
+}</pre>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">07</span>
+  </div>
+
+  <!-- ============ PROJECT 3 CONTINUED ============ -->
+  <div class="page project-page">
+    <div class="project-header purple" style="padding:25px 50px 20px;">
+      <span class="project-num" style="font-size:12px;">Project 03 — Continued</span>
+      <h1 class="project-title" style="font-size:26px;">Push Button Toggle Circuit</h1>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon purple">⚙️</span> How It Works</div>
+      <div class="how-it-works">
+        <ol>
+          <li><strong>Pull-Down Resistor:</strong> The 10KΩ resistor connects the button pin to GND. Without pressing
+            the button, the pin reads LOW (0V). This prevents the pin from "floating" and giving random readings.</li>
+          <li><strong>Button Press Detection:</strong> When the button is pressed, it connects pin 2 to 5V (HIGH). The
+            code checks if the current reading is HIGH and the previous reading was LOW — this detects a "rising edge"
+            (the moment of press).</li>
+          <li><strong>State Toggle:</strong> On each valid press, the boolean variable <code>ledState</code> is flipped
+            using the NOT operator (!). If it was false (OFF), it becomes true (ON), and vice versa.</li>
+          <li><strong>Debouncing:</strong> A 50ms delay is added after each read cycle to filter out mechanical bounce —
+            the rapid on/off signals that mechanical buttons produce when pressed. Without this, a single press could be
+            read as multiple presses.</li>
+          <li><strong>LED Control:</strong> The <code>digitalWrite()</code> function sets the LED pin based on the
+            current <code>ledState</code>, turning the LED on or off accordingly.</li>
+        </ol>
+      </div>
+
+      <div class="section-title" style="margin-top:24px;"><span class="icon purple">🎯</span> Key Learning Outcomes
+      </div>
+      <div class="learning-box">
+        <div class="learning-item p">✅ Digital input reading from buttons</div>
+        <div class="learning-item p">✅ Pull-up and pull-down resistor concepts</div>
+        <div class="learning-item p">✅ Software debouncing techniques</div>
+        <div class="learning-item p">✅ State management with boolean variables</div>
+        <div class="learning-item p">✅ Edge detection (rising/falling)</div>
+        <div class="learning-item p">✅ Interactive user input handling</div>
+      </div>
+
+      <div
+        style="margin-top:28px; padding:20px 24px; background:linear-gradient(135deg, rgba(123,97,255,0.06), rgba(0,180,216,0.06)); border-radius:var(--radius); border:1px solid rgba(123,97,255,0.15);">
+        <p style="font-size:14px; font-weight:700; color:var(--primary); margin-bottom:8px;">💡 Try This Challenge!</p>
+        <p style="font-size:12.5px; color:var(--gray-600); line-height:1.7;">
+          Add a second button and LED to create a two-channel toggle system. Can you also add a "long press" feature
+          where holding the button for 2 seconds toggles both LEDs simultaneously?
+        </p>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">08</span>
+  </div>
+
+  <!-- ============ PROJECT 4: BUZZER ALARM ============ -->
+  <div class="page project-page">
+    <div class="project-header red">
+      <span class="project-num">Project 04</span>
+      <h1 class="project-title">Buzzer Alarm System</h1>
+      <span class="project-level">⚡ Basic Level</span>
+      <span class="header-icon">🔔</span>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon red">📝</span> Project Description</div>
+      <p class="description">
+        Build a smart alarm system that uses a Light Dependent Resistor (LDR) to detect changes in light and triggers a
+        piezo buzzer when light intensity drops below a threshold — simulating a security alarm that activates in
+        darkness or when someone blocks a light beam. This project combines analog sensors, threshold-based decision
+        making, and audio output, giving you a taste of how real-world security systems work at their most fundamental
+        level.
+      </p>
+
+      <div class="section-title"><span class="icon red">🔧</span> Components Required</div>
+      <div class="components-grid">
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Arduino UNO × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent4)"></span> Piezo Buzzer × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent)"></span> LDR Sensor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent5)"></span> 10KΩ Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent3)"></span> LED (Red) × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-300)"></span> 220Ω Resistor × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent2)"></span> Breadboard × 1</div>
+        <div class="component-chip"><span class="dot" style="background:var(--gray-600)"></span> Jumper Wires × 6</div>
+        <div class="component-chip"><span class="dot" style="background:var(--accent)"></span> USB Cable × 1</div>
+      </div>
+
+      <div class="section-title"><span class="icon red">⚡</span> Circuit Diagram</div>
+      <div class="circuit-container">
+        <img src="buzzer_alarm_circuit.png" alt="Buzzer Alarm Circuit Diagram">
+        <p class="circuit-label">Fig 4.1 — LDR sensor with buzzer and indicator LED on Arduino UNO</p>
+      </div>
+
+      <div class="section-title"><span class="icon red">💻</span> Arduino Code</div>
+      <div class="code-block">
+        <span class="code-lang">Arduino C++</span>
+        <pre><span class="comment">// Buzzer Alarm System — Project 04</span>
+<span class="keyword">int</span> ldrPin = <span class="number">A0</span>;      <span class="comment">// LDR on analog pin A0</span>
+<span class="keyword">int</span> buzzerPin = <span class="number">8</span>;    <span class="comment">// Buzzer on pin 8</span>
+<span class="keyword">int</span> ledPin = <span class="number">13</span>;      <span class="comment">// Alert LED on pin 13</span>
+<span class="keyword">int</span> threshold = <span class="number">300</span>;  <span class="comment">// Light threshold</span>
+
+<span class="keyword">void</span> <span class="function">setup</span>() {
+  <span class="function">pinMode</span>(buzzerPin, <span class="number">OUTPUT</span>);
+  <span class="function">pinMode</span>(ledPin, <span class="number">OUTPUT</span>);
+  <span class="function">Serial</span>.<span class="function">begin</span>(<span class="number">9600</span>);
+}
+
+<span class="keyword">void</span> <span class="function">loop</span>() {
+  <span class="keyword">int</span> ldrValue = <span class="function">analogRead</span>(ldrPin);
+  <span class="function">Serial</span>.<span class="function">println</span>(ldrValue);
+
+  <span class="keyword">if</span> (ldrValue < threshold) {
+    <span class="function">digitalWrite</span>(buzzerPin, <span class="number">HIGH</span>);
+    <span class="function">digitalWrite</span>(ledPin, <span class="number">HIGH</span>);
+  } <span class="keyword">else</span> {
+    <span class="function">digitalWrite</span>(buzzerPin, <span class="number">LOW</span>);
+    <span class="function">digitalWrite</span>(ledPin, <span class="number">LOW</span>);
+  }
+  <span class="function">delay</span>(<span class="number">100</span>);
+}</pre>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">09</span>
+  </div>
+
+  <!-- ============ PROJECT 4 CONTINUED ============ -->
+  <div class="page project-page">
+    <div class="project-header red" style="padding:25px 50px 20px;">
+      <span class="project-num" style="font-size:12px;">Project 04 — Continued</span>
+      <h1 class="project-title" style="font-size:26px;">Buzzer Alarm System</h1>
+    </div>
+    <div class="project-body">
+      <div class="section-title"><span class="icon red">⚙️</span> How It Works</div>
+      <div class="how-it-works">
+        <ol>
+          <li><strong>LDR Voltage Divider:</strong> The LDR and 10KΩ resistor form a voltage divider connected to analog
+            pin A0. The LDR's resistance decreases with more light and increases in darkness. This causes the voltage at
+            A0 to change proportionally.</li>
+          <li><strong>Analog Reading:</strong> The <code>analogRead()</code> function converts the voltage at A0 to a
+            digital value between 0 (0V) and 1023 (5V). Bright light = high value, darkness = low value.</li>
+          <li><strong>Threshold Comparison:</strong> The code compares the LDR reading against a threshold value (300).
+            If the light level drops below this threshold (darkness detected), the alarm triggers.</li>
+          <li><strong>Buzzer Activation:</strong> When the threshold condition is met, pin 8 goes HIGH, activating the
+            piezo buzzer which produces an audible alarm sound.</li>
+          <li><strong>Visual Alert:</strong> Simultaneously, pin 13 drives the red LED, providing a visual warning
+            alongside the audible buzzer.</li>
+          <li><strong>Serial Monitor:</strong> The LDR values are continuously printed to the Serial Monitor (9600
+            baud), allowing you to observe real-time sensor readings and calibrate the threshold for your environment.
+          </li>
+        </ol>
+      </div>
+
+      <div class="section-title" style="margin-top:24px;"><span class="icon red">🎯</span> Key Learning Outcomes</div>
+      <div class="learning-box">
+        <div class="learning-item r">✅ Analog sensor reading (ADC conversion)</div>
+        <div class="learning-item r">✅ Voltage divider circuit design</div>
+        <div class="learning-item r">✅ Threshold-based decision making</div>
+        <div class="learning-item r">✅ Using the Serial Monitor for debugging</div>
+        <div class="learning-item r">✅ Combining multiple output devices</div>
+        <div class="learning-item r">✅ Real-world sensor applications</div>
+      </div>
+
+      <div
+        style="margin-top:28px; padding:20px 24px; background:linear-gradient(135deg, rgba(255,107,107,0.06), rgba(255,217,61,0.06)); border-radius:var(--radius); border:1px solid rgba(255,107,107,0.15);">
+        <p style="font-size:14px; font-weight:700; color:var(--primary); margin-bottom:8px;">💡 Try This Challenge!</p>
+        <p style="font-size:12.5px; color:var(--gray-600); line-height:1.7;">
+          Upgrade this alarm by using the <code>tone()</code> function to create different alarm sounds — try a police
+          siren effect by alternating between two frequencies! Add a second sensor (like a PIR motion detector) to
+          create a multi-sensor security system.
+        </p>
+      </div>
+
+      <div
+        style="margin-top:20px; padding:20px 24px; background:var(--primary); border-radius:var(--radius); color:var(--white);">
+        <p style="font-size:14px; font-weight:700; margin-bottom:8px;">🏆 Congratulations!</p>
+        <p style="font-size:12.5px; opacity:0.8; line-height:1.7;">
+          You have completed all 4 basic electronics projects! You now understand digital/analog I/O, timing circuits,
+          user input, sensor integration, and output control. You are ready to move on to intermediate and advanced
+          projects!
+        </p>
+      </div>
+    </div>
+    <span class="page-footer">ELECTRONICS PROJECT BOOKLET</span>
+    <span class="page-number">10</span>
+  </div>
+
+</body>
+
+</html>
